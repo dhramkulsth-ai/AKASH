@@ -1,0 +1,137 @@
+<! DOCTYPE html> 
+<html> 
+<head> 
+<style> 
+LOGIN PROJECT 
+*{ 
+   margin:0; 
+   padding:0; 
+font-family:Arial,Helvetica,sana-serif; 
+   color:red; 
+   } 
+   .container{ 
+              width:100%; 
+     height:100vh; 
+     background-image: url(image.jpg); 
+     background-position:center; 
+     background-size:cover; 
+     display:flex; 
+     align-items:center; 
+     } 
+     .sub-container{ 
+     width:30%; 
+     height:75vh; 
+     margin-left:15%; 
+     border-radius:15px; 
+     background-color:yellow; 
+     box-shadow:3px 3px 50px; 
+     background-color:pink; 
+     background-position:93%; 
+     background-size:50%; 
+     background-repeat:no-repeat; 
+     } 
+     .left-container{ 
+     width:100%; 
+     } 
+     .left{ 
+     width:40%; 
+     margin-top:65px; 
+     margin-left:70px; 
+     } 
+     .login{ 
+     font-size:18px; 
+     } 
+     .a heading{ 
+     margin-top:25px; 
+     color:#29c5f6; 
+     } 
+     input{ 
+     display:block; 
+     width:90%; 
+     margin-bottom:25px; 
+     padding:7px; 
+     font-size:18px; 
+     outline:none; 
+     } 
+     .f-password{ 
+     margin:25px; 
+     cursor:pointer; 
+     color:green; 
+     } 
+     .f-password:hover{ 
+     color:orange; 
+     } 
+     .s-button{ 
+     border:none; 
+     width:95%; 
+     padding:10px; 
+     background-color:skyblue; 
+     color;white; 
+     margin-bottom:25px; 
+     font-size:18px; 
+     cursor:pointer; 
+     } 
+     .s-button:hover{ 
+     background-color:gray; 
+     } 
+     .t-button{ 
+     font-size:18px; 
+     color:skyblue; 
+     margin-left:5px; 
+     cursor:pointer; 
+     } 
+     .t-button{ 
+     color:gray; 
+     } 
+     .right-container{ 
+     width:100px; 
+     display:none; 
+     } 
+     .right{ 
+     width:40px; 
+     margin-top:65px; 
+     margin-left:70px; 
+     } 
+     .n-new{ 
+     font-size:18px; 
+     } 
+</style> 
+</head> 
+<body> 
+<div class="container"> 
+<div class="sub-container" id="signIn"> 
+<div class="left"> 
+<h1 class="a-heading">SING IN</H1> 
+<form class="login"> 
+<input type="email" placeholder="Email"> 
+<input type="password" placeholder="password"> 
+<p class="f-password">forgot password?</p> 
+<button type="submit"class="s-button">SIGN IN</button> 
+<p 
+class="n-new 
+Member<i 
+class="t-button" 
+hidden="true"onclick="showSignup()"sign up now</i></p> 
+</form> 
+</div> 
+</div> 
+</div class="right-container" id="signup"> 
+<div class="right"> 
+</div> 
+</div> 
+</div> 
+</div> 
+<script> 
+var signin = document.getElementById('signIn'); 
+function showSignu() 
+{ 
+signin.style.display= "none"; 
+signup.style.display = "block"; 
+} 
+function hidesignup(){ 
+signin.style.display="block"; 
+signup.style.display="none"; 
+} 
+</script> 
+</body> 
+</html>
